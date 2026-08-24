@@ -86,7 +86,7 @@ function checkGameOver() {
 }
 
 function playBtnClick() {
-    state.bordem = 0;
+    state.boredom = 0;
 
     render();
 }
